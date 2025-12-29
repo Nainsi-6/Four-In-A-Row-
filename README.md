@@ -1,7 +1,9 @@
 ```markdown
 # 4 in a Row (Connect Four) - Real-Time Multiplayer Game
 
-A full-stack, real-time multiplayer implementation of the classic "4 in a Row" game. This project features real-time matchmaking, a competitive bot, persistent game history using PostgreSQL, and decoupled analytics processing using Apache Kafka.
+A full-stack, real-time multiplayer implementation of the classic "4 in a Row" game. This project
+features real-time matchmaking, a competitive bot, persistent game history using PostgreSQL, and
+decoupled analytics processing using Apache Kafka.
 
 ## 🚀 Features
 
